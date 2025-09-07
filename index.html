@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu QR Code</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121212;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+      font-size: 1.8rem;
+      color: #00BFFF;
+    }
+
+    .menu {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 100%;
+      max-width: 350px;
+    }
+
+    .menu a {
+      display: block;
+      padding: 15px;
+      text-decoration: none;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .menu a:nth-child(1) { background-color: #FF6B6B; }
+    .menu a:nth-child(2) { background-color: #FFD93D; color: #000000; }
+    .menu a:nth-child(3) { background-color: #6BCB77; color: #000000; }
+
+    .menu a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #888888;
+    }
+  </style>
+</head>
+<body>
+  <h1>Choisissez un lien :</h1>
+  <div class="menu">
+    <a href="https://www.example1.com" target="_blank">Lien 1</a>
+    <a href="https://www.example2.com" target="_blank">Lien 2</a>
+    <a href="https://www.example3.com" target="_blank">Lien 3</a>
+  </div>
+  <footer>Scannez le QR code pour revenir à ce menu</footer>
+</body>
+</html>
